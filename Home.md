@@ -29,7 +29,13 @@ The circuit diagram for monitoring humidity and temperature is shown in the figu
 The DHT11 sensor senses humidity and temperature, and sends the information to digital pin D2 of NodeMCU ESP8266 board, as shown in the above figure. From NodeMCU, humidity and temperature values are uploaded to the Cloud at regular intervals of time through the NodeMCU ESP8266 Wi-Fi module. From the Cloud, humidity and temperature values can be seen graphically on the ThingSpeak platform from anywhere in the world.
 
 ### _Construction and testing:_
-ThingSpeak is an open-source data platform but you need to register to use it. After registering, login to your account and create a new channel with humidity as one field and temperature as another, as shown in the figure below. Once a new channel is created, it will generate two API keys, namely, write an API key and read the API key. Replace the line given below in the program with your write API key:
+![](https://github.com/pranavkhatale/IoT-based-Weather-Station-using-Thingspeak-IoT-Analytics-Platform/blob/master/1.png?raw=true)
+ThingSpeak is an open-source data platform but you need to register to use it. After registering, login to your account and create a new channel with humidity as one field and temperature as another, as shown in the figure below.
+
+![](https://github.com/pranavkhatale/IoT-based-Weather-Station-using-Thingspeak-IoT-Analytics-Platform/blob/master/2.png?raw=true)
+![](https://github.com/pranavkhatale/IoT-based-Weather-Station-using-Thingspeak-IoT-Analytics-Platform/blob/master/3.png?raw=true)
+
+Once a new channel is created, it will generate two API keys, namely, write an API key and read the API key. Replace the line given below in the program with your write API key:
 
 _String apiKey = “NTIM1RXET6YVUVWF“;_
 

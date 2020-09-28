@@ -4,16 +4,17 @@
 ![](https://github.com/pranavkhatale/IoT-based-Weather-Station-using-Thingspeak-IoT-Analytics/blob/master/Block%20Diagram.jpg?raw=true)
 
 ### Component and Supplies:
-| Hardware | No. of Units |
+| Hardware | Quantity |
 |---|---|
-| NodeMCU ESP8266-12E | 1 Unit |
-| DHT11 Sensor | 1 Unit |
-| Jumper Wires (Male-to-Male) |10 Units|
-| Breadboard |1 Unit|
+| NodeMCU ESP8266-12E | 1 |
+| DHT11 Sensor | 1 |
+| Jumper Wires (Male-to-Male) |10 |
+| Breadboard |1 |
 
-| Software |
+| Software & Online tools |
 |---|
 | Arduino IDE |
+| Web Browser |
 | Thingspeak Account|
 
 ### Prerequisites:
@@ -27,7 +28,7 @@ The circuit diagram for monitoring humidity and temperature is shown in the figu
 The DHT11 sensor senses humidity and temperature, and sends the information to digital pin D2 of NodeMCU ESP8266 board, as shown in the above figure. From NodeMCU, humidity and temperature values are uploaded to the Cloud at regular intervals of time through the NodeMCU ESP8266 Wi-Fi module. From the Cloud, humidity and temperature values can be seen graphically on the ThingSpeak platform from anywhere in the world.
 
 ### Construction and testing:
-ThingSpeak is an open-source data platform but you need to register to use it. After registering, login to your account and create a new channel with humidity as one field and temperature as another, as shown in the figure below. Once a new channel is created, it will generate two API keys, namely, write API key and read the API key. Replace the line given below in the program with your write API key:
+ThingSpeak is an open-source data platform but you need to register to use it. After registering, login to your account and create a new channel with humidity as one field and temperature as another, as shown in the figure below. Once a new channel is created, it will generate two API keys, namely, write an API key and read the API key. Replace the line given below in the program with your write API key:
 
 _String apiKey = “NTIM1RXET6YVUVWF“;_
 
@@ -41,4 +42,4 @@ Compile the sketch/program and upload it to Arduino MCU through Arduino IDE. Ens
 
 ### Other applications : 
 
-Along with temperature and humidity sensor, other sensors like gas, voltage, current and energy can be used based on the requirement. Moreover, it is also possible to take further actions by controlling the actuators from the Internet once the sensor values are going above/below predetermined values.
+Along with temperature and humidity sensor, other sensors like gas, voltage, current, and energy can be used based on the requirement. Moreover, it is also possible to take further actions by controlling the actuators from the Internet once the sensor values are going above/below predetermined values.

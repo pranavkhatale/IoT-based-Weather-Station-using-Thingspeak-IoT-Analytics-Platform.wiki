@@ -1,9 +1,9 @@
-# **_Welcome to the IoT-based-Weather-Station-using-Thingspeak-IoT-Analytics-Platform wiki!_**
-### _Monitor the Temperature and Humidity on any device and also upload that data to Thingspeak Cloud._
+# **_Welcome to the IoT-based-Weather-Station-using-ThingSpeak-IoT-Analytics-Platform wiki!_**
+### _Monitor the Temperature and Humidity on any internet-connected device have Web Browser and also upload that data to ThingSpeak IoT Analytics Platform._
 
 ![Project Image1](https://github.com/pranavkhatale/IoT-based-Weather-Station-using-Thingspeak-IoT-Analytics-Platform/blob/master/Project%20Image%203.jpg?raw=true)
 
-#### **Block Daigram:**
+#### **Block Diagram:**
 ![](https://github.com/pranavkhatale/IoT-based-Weather-Station-using-Thingspeak-IoT-Analytics/blob/master/Block%20Diagram.jpg?raw=true)
 
 ### _Required components & tools:_
@@ -61,7 +61,7 @@ Connect the board with a USB cable to the computer. Compile the sketch/program a
 ![](https://github.com/pranavkhatale/IoT-based-Weather-Station-using-Thingspeak-IoT-Analytics-Platform/blob/master/4.png?raw=true)
 ![](https://github.com/pranavkhatale/IoT-based-Weather-Station-using-Thingspeak-IoT-Analytics-Platform/blob/master/5.png?raw=true)
 
-Finally, your project looks like this image shown below,
+Finally, your project looks like this image shown below in Web Browser,
 
 ![](https://github.com/pranavkhatale/IoT-based-Weather-Station-using-Thingspeak-IoT-Analytics-Platform/blob/master/6.png?raw=true)
 

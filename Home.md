@@ -5,7 +5,7 @@
 
 ### _Component and Supplies:_
 | **_Hardware_** | **_Quantity_** |
-|---|---|
+|---| :---: |
 | [NodeMCU ESP8266-12E Board](https://en.wikipedia.org/wiki/NodeMCU) | 1 |
 | DHT11 Sensor Module | 1 |
 | Jumper Wires (Male-to-Female) | 3 |

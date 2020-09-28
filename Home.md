@@ -1,6 +1,6 @@
 # **_Welcome to the IoT-based-Weather-Station-using-Thingspeak-IoT-Analytics-Platform wiki!_**
 ### _Monitor the Temperature and Humidity on any device and also upload that data to Thingspeak Cloud._
-
+![Project Image1](https://github.com/pranavkhatale/IoT-based-Weather-Station-using-Thingspeak-IoT-Analytics-Platform/blob/master/Project%20Image%203.jpg?raw=true)
 ![](https://github.com/pranavkhatale/IoT-based-Weather-Station-using-Thingspeak-IoT-Analytics/blob/master/Block%20Diagram.jpg?raw=true)
 
 ### _Component and Supplies:_

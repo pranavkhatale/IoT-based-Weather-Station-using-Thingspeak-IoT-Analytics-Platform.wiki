@@ -4,14 +4,15 @@
 ![](https://github.com/pranavkhatale/IoT-based-Weather-Station-using-Thingspeak-IoT-Analytics/blob/master/Block%20Diagram.jpg?raw=true)
 
 ### Component and Supplies:
-| Hardware | Quantity |
+| **_Hardware_** | **_Quantity_** |
 |---|---|
 | NodeMCU ESP8266-12E | 1 |
-| DHT11 Sensor | 1 |
-| Jumper Wires (Male-to-Male) |10 |
-| Breadboard |1 |
+| DHT11 Sensor Module | 1 |
+| Jumper Wires (Male-to-Male) | 10 |
+| Breadboard | 1 |
+| USB Cable | 1 |
 
-| Software & Online tools |
+| **_Software & Online tools_** |
 |---|
 | Arduino IDE |
 | Web Browser |

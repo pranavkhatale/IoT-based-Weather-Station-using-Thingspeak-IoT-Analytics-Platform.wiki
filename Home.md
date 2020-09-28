@@ -46,6 +46,8 @@ String Password = “Pass@123”;_
 
 The program should be verified with your Wi-Fi setup. It uses the DHT library. If the DHT library is not present in your Arduino folder, download it from https://github.com/adafruit/DHT-sensor-library. To import the DHT library in Arduino IDE, select Sketch >>> Import library >>> Add library >>> Select the library that you have downloaded.
 Compile the sketch/program and upload it to Arduino MCU through Arduino IDE. Ensure that the Wi-Fi modem and the Internet connection in your PC/smartphone are working properly. Once sketch uploading is done, it will upload humidity and temperature values on the ThingSpeak platform and you will be able to see it graphically in the Private view window, as shown in the figure below. If you want to change the channel or field name, you can change it from Channel Settings (shown in the figure below).
+![](https://github.com/pranavkhatale/IoT-based-Weather-Station-using-Thingspeak-IoT-Analytics-Platform/blob/master/4.png?raw=true)
+![](https://github.com/pranavkhatale/IoT-based-Weather-Station-using-Thingspeak-IoT-Analytics-Platform/blob/master/5.png?raw=true)
 
 ### _Other applications:_ 
 

@@ -16,7 +16,7 @@
 |---|
 | Arduino IDE |
 | Web Browser |
-| Thingspeak Account|
+| [Thingspeak Account](https://thingspeak.com/) |
 
 ### Prerequisites:
 Arduino IDE with ESP8266 add-on installed.

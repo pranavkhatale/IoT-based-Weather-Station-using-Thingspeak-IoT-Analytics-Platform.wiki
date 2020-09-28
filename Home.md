@@ -1,9 +1,9 @@
-# **Welcome to the IoT-based-Weather-Station-using-Thingspeak-IoT-Analytics wiki!**
+# **_Welcome to the IoT-based-Weather-Station-using-Thingspeak-IoT-Analytics wiki!_**
 ### _Monitor the Temperature and Humidity on any device and also upload that data to Thingspeak Cloud._
 
 ![](https://github.com/pranavkhatale/IoT-based-Weather-Station-using-Thingspeak-IoT-Analytics/blob/master/Block%20Diagram.jpg?raw=true)
 
-### Component and Supplies:
+### _Component and Supplies:_
 | **_Hardware_** | **_Quantity_** |
 |---|---|
 | [NodeMCU ESP8266-12E Board](https://en.wikipedia.org/wiki/NodeMCU) | 1 |
@@ -18,17 +18,17 @@
 | [Web Browser](https://en.wikipedia.org/wiki/Web_browser) |
 | [Thingspeak Account](https://thingspeak.com/) |
 
-### Prerequisites:
+### _Prerequisites:_
 Arduino IDE with ESP8266 add-on installed.
 
-### Circuit and working:
+### _Circuit description and working:_
 The circuit diagram for monitoring humidity and temperature is shown in the figure below. It is built around NodeMCU ESP8266-12E board, DHT11 Sensor, and few jumper wires on the solderless breadboard.
 
-### Schematic:
+### _Schematic:_
 
 The DHT11 sensor senses humidity and temperature, and sends the information to digital pin D2 of NodeMCU ESP8266 board, as shown in the above figure. From NodeMCU, humidity and temperature values are uploaded to the Cloud at regular intervals of time through the NodeMCU ESP8266 Wi-Fi module. From the Cloud, humidity and temperature values can be seen graphically on the ThingSpeak platform from anywhere in the world.
 
-### Construction and testing:
+### _Construction and testing:_
 ThingSpeak is an open-source data platform but you need to register to use it. After registering, login to your account and create a new channel with humidity as one field and temperature as another, as shown in the figure below. Once a new channel is created, it will generate two API keys, namely, write an API key and read the API key. Replace the line given below in the program with your write API key:
 
 _String apiKey = “NTIM1RXET6YVUVWF“;_
@@ -41,6 +41,6 @@ String Password = “Pass@123”;_
 The program should be verified with your Wi-Fi setup. It uses the DHT library. If the DHT library is not present in your Arduino folder, download it from https://github.com/adafruit/DHT-sensor-library. To import the DHT library in Arduino IDE, select Sketch >>> Import library >>> Add library >>> Select the library that you have downloaded.
 Compile the sketch/program and upload it to Arduino MCU through Arduino IDE. Ensure that the Wi-Fi modem and the Internet connection in your PC/smartphone are working properly. Once sketch uploading is done, it will upload humidity and temperature values on the ThingSpeak platform and you will be able to see it graphically in the Private view window, as shown in the figure below. If you want to change the channel or field name, you can change it from Channel Settings (shown in the figure below).
 
-### Other applications : 
+### _Other applications:_ 
 
-Along with temperature and humidity sensor, other sensors like gas, voltage, current, and energy can be used based on the requirement. Moreover, it is also possible to take further actions by controlling the actuators from the Internet once the sensor values are going above/below predetermined values.
+Along with temperature and humidity sensors, other sensors like gas, voltage, current, and energy can be used based on the requirement. Moreover, it is also possible to take further actions by controlling the actuators from the Internet once the sensor values are going above/below predetermined values.

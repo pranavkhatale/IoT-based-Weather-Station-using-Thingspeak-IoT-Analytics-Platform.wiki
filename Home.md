@@ -8,7 +8,7 @@
 |---|---|
 | NodeMCU ESP8266-12E | 1 |
 | DHT11 Sensor Module | 1 |
-| Jumper Wires (Male-to-Male) | 10 |
+| Jumper Wires (Male-to-Female) | 3 |
 | Breadboard | 1 |
 | USB Cable | 1 |
 

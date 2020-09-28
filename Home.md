@@ -53,5 +53,3 @@ Compile the sketch/program and upload it to Arduino MCU through Arduino IDE. Ens
 ### _Other applications:_ 
 
 Along with temperature and humidity sensors, other sensors like gas, voltage, current, and energy can be used based on the requirement. Moreover, it is also possible to take further actions by controlling the actuators from the Internet once the sensor values are going above/below predetermined values.
-![Project Image2](https://github.com/pranavkhatale/IoT-based-Weather-Station-using-Thingspeak-IoT-Analytics-Platform/blob/master/Project%20Image2.jpg?raw=true)
-![Project Image2](https://github.com/pranavkhatale/IoT-based-Weather-Station-using-Thingspeak-IoT-Analytics-Platform/blob/master/Project%20Image1.jpg?raw=true)

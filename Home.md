@@ -47,9 +47,14 @@ Once a new channel is created, go to **API Keys** tab, ThingSpeak will generate 
 Next, substitute _const char *ssid_ and _const char *pass_ with your Wi-Fi name and Wi-Fi password in the two lines given below in the program (code_Weather_Station.ino):
 
 `const char *ssid =  "DLinkWiFi";`
+
 `const char *pass =  "Pass@123";`
 
-The program should be verified with your Wi-Fi setup. It uses the DHT library. If the DHT library is not present in your Arduino IDE go to the **Tools** tab, select **Manage Libraries...**, a **Library Manager** window will pop-up, type **DHT sensor library** in the search box select library provided by Adafruit & click **Install**. Connect the board with a USB cable to the computer. Compile the sketch/program and upload it to NodeMCU Board through Arduino IDE (don't forget to select **Board** & **Port** before uploading the sketch). Ensure that the Wi-Fi modem and the Internet connection in your PC/smartphone are working properly. Once sketch uploading is done, it will upload humidity and temperature values on the ThingSpeak platform and you will be able to see it graphically in the Private view window, as shown in the figure below. If you want to change the channel or field name, you can change it from Channel Settings (shown in the figure below).
+The program should be verified with your Wi-Fi setup. It uses the DHT library. If the DHT library is not present in your Arduino IDE go to the **Tools** tab, select **Manage Libraries...**, a **Library Manager** window will pop-up, type **DHT sensor library** in the search box select library provided by Adafruit & click **Install**. 
+
+![](https://github.com/pranavkhatale/IoT-based-Weather-Station-using-Thingspeak-IoT-Analytics-Platform/blob/master/DHT%20Sensor%20Library%20Installation.png?raw=true)
+
+Connect the board with a USB cable to the computer. Compile the sketch/program and upload it to NodeMCU Board through Arduino IDE (don't forget to select **Board** & **Port** before uploading the sketch). Ensure that the Wi-Fi modem and the Internet connection in your PC/smartphone are working properly. Once sketch uploading is done, it will upload humidity and temperature values on the ThingSpeak platform and you will be able to see it graphically in the Private view window, as shown in the figure below. If you want to change the channel or field name, you can change it from Channel Settings (shown in the figure below).
 
 ![](https://github.com/pranavkhatale/IoT-based-Weather-Station-using-Thingspeak-IoT-Analytics-Platform/blob/master/4.png?raw=true)
 ![](https://github.com/pranavkhatale/IoT-based-Weather-Station-using-Thingspeak-IoT-Analytics-Platform/blob/master/5.png?raw=true)

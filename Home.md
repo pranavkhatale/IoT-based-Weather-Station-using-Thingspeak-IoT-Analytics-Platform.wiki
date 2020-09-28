@@ -14,8 +14,8 @@
 
 | **_Software & Online tools_** |
 |---|
-| Arduino IDE |
-| Web Browser |
+| [Arduino IDE](https://www.arduino.cc/en/Main/Software) |
+| [Web Browser](https://en.wikipedia.org/wiki/Web_browser) |
 | [Thingspeak Account](https://thingspeak.com/) |
 
 ### Prerequisites:

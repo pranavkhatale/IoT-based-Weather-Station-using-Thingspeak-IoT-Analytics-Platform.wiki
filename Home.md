@@ -1,5 +1,6 @@
 # **_Welcome to the IoT-based-Weather-Station-using-Thingspeak-IoT-Analytics-Platform wiki!_**
 ### _Monitor the Temperature and Humidity on any device and also upload that data to Thingspeak Cloud._
+
 ![Project Image1](https://github.com/pranavkhatale/IoT-based-Weather-Station-using-Thingspeak-IoT-Analytics-Platform/blob/master/Project%20Image%203.jpg?raw=true)
 ![](https://github.com/pranavkhatale/IoT-based-Weather-Station-using-Thingspeak-IoT-Analytics/blob/master/Block%20Diagram.jpg?raw=true)
 
@@ -33,21 +34,23 @@ The DHT11 sensor senses humidity and temperature, and sends the information to d
 
 ![](https://github.com/pranavkhatale/IoT-based-Weather-Station-using-Thingspeak-IoT-Analytics-Platform/blob/master/1.png?raw=true)
 
-ThingSpeak is an IoT analytics platform but you need to register to use it. After registering, login to your account and **Create a new channel** with **Name**, add **Description**, Temperature as **Field1**, and Humidity as **Field2** (tick the square boxes shown in front of it), you can add **Elevation**, **Latitude** & **Longitude** of the place where you are installing this weather station (tick **Show Channel Location**) as shown in the figure below. Finally don't forget to tick the **Show Status** square box & click **Save Channel**.
+Go to [ThingSpeak](https://thingspeak.com/) website on a Web Browser.
+Thingspeak is an IoT analytics platform but you need to register to use it. After registering, login to your account and **Create a new channel** with **Name**, add **Description**, Temperature as **Field1**, and Humidity as **Field2** (tick the square boxes shown in front of it), you can add **Elevation**, **Latitude** & **Longitude** of the place where you are installing this weather station (tick **Show Channel Location**) as shown in the figure below. Finally don't forget to tick the **Show Status** square box & click **Save Channel**.
 
 ![](https://github.com/pranavkhatale/IoT-based-Weather-Station-using-Thingspeak-IoT-Analytics-Platform/blob/master/2.png?raw=true)
 ![](https://github.com/pranavkhatale/IoT-based-Weather-Station-using-Thingspeak-IoT-Analytics-Platform/blob/master/3.png?raw=true)
 
 Once a new channel is created, go to **API Keys** tab, ThingSpeak will generate two API keys, namely, write an API key and read the API key. Replace the line given below in the program with your write API key:
 
-`String apiKey = “NTIM1RXET6YVUVWF“; //  Enter your Write API key from ThingSpeak IoT Analytics Cloud platform.`
+`String apiKey = “NTIM1RXET6YVUVWF“;`
 
-Next, substitute _const char *ssid_ and _const char *pass_ with your Wi-Fi name and Wi-Fi password in the two lines given below in the program (code.ino):
+Next, substitute _const char *ssid_ and _const char *pass_ with your Wi-Fi name and Wi-Fi password in the two lines given below in the program (code_Weather_Station.ino):
 
-`const char *ssid =  "DLinkWiFi";    // Replace with your Wi-Fi ssid.`
-`const char *pass =  "Pass@123";     // Replace with your Wi-Fi wpa2 key.`
+`const char *ssid =  "DLinkWiFi";`
+`const char *pass =  "Pass@123";`
 
-The program should be verified with your Wi-Fi setup. It uses the DHT library. If the DHT library is not present in your Arduino folder, download & install it, from https://github.com/adafruit/DHT-sensor-library. To import the DHT library in Arduino IDE, select Sketch >>> Import library >>> Add library >>> Select the library that you have downloaded. Compile the sketch/program and upload it to Arduino MCU through Arduino IDE (don't forget to select Board & Port before uploading the sketch). Ensure that the Wi-Fi modem and the Internet connection in your PC/smartphone are working properly. Once sketch uploading is done, it will upload humidity and temperature values on the ThingSpeak platform and you will be able to see it graphically in the Private view window, as shown in the figure below. If you want to change the channel or field name, you can change it from Channel Settings (shown in the figure below).
+The program should be verified with your Wi-Fi setup. It uses the DHT library. If the DHT library is not present in your Arduino IDE go to the **Tools** tab, select **Manage Libraries...**, a **Library Manager** window will pop-up, type **DHT sensor library** in the search box select library provided by Adafruit & click **Install**. Connect the board with a USB cable to the computer. Compile the sketch/program and upload it to NodeMCU Board through Arduino IDE (don't forget to select **Board** & **Port** before uploading the sketch). Ensure that the Wi-Fi modem and the Internet connection in your PC/smartphone are working properly. Once sketch uploading is done, it will upload humidity and temperature values on the ThingSpeak platform and you will be able to see it graphically in the Private view window, as shown in the figure below. If you want to change the channel or field name, you can change it from Channel Settings (shown in the figure below).
+
 ![](https://github.com/pranavkhatale/IoT-based-Weather-Station-using-Thingspeak-IoT-Analytics-Platform/blob/master/4.png?raw=true)
 ![](https://github.com/pranavkhatale/IoT-based-Weather-Station-using-Thingspeak-IoT-Analytics-Platform/blob/master/5.png?raw=true)
 ![](https://github.com/pranavkhatale/IoT-based-Weather-Station-using-Thingspeak-IoT-Analytics-Platform/blob/master/6.png?raw=true)
